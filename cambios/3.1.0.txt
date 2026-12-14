@@ -1,2 +1,0 @@
-DESCARGUE LAS ACTUALIZACIONES DEL DRIVE.
-Se implementó Diagrama Gantt con Ruta critica.
